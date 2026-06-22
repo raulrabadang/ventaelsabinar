@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta El Sabinar | Carnes a la brasa y arroces</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="container flex-nav">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo Venta El Sabinar">
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="carta.html">Nuestra Carta</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/hero.png');">
+        <div class="hero-content container">
+            <h1>Venta El Sabinar</h1>
+            <p>Especialistas en carnes a la brasa y arroces en Los Belones</p>
+            <a href="carta.html" class="btn">Ver Carta</a>
+        </div>
+    </section>
+
+    <!-- Especialidad -->
+    <section class="especialidad container text-center section-padding">
+        <h2>Nuestra Especialidad</h2>
+        <p>Disfruta de la mejor selección de carnes a la brasa de vaca vieja, cortes ibéricos y nuestros arroces tradicionales cocinados con pasión y los mejores ingredientes de la huerta murciana.</p>
+    </section>
+
+    <!-- Galería en estilo Carrusel -->
+    <section class="galeria section-padding">
+        <div class="container">
+            <h2 class="text-center">Galería</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn" id="prev-gallery" aria-label="Imagen anterior">&#10094;</button>
+                <div class="carousel-track-wrapper">
+                    <div class="carousel-track" id="gallery-track">
+                        <img src="img/galeria1.jpg" alt="Comensal disfrutando de la carne" class="carousel-img">
+                        <img src="img/galeria2.jpg" alt="Camarero sirviendo plato" class="carousel-img">
+                        <img src="img/galeria3.jpg" alt="Equipo de cocina" class="carousel-img">
+                        <img src="img/galeria4.jpg" alt="Chuletas de cordero" class="carousel-img">
+                        <img src="img/galeria5.jpg" alt="Chipirones" class="carousel-img">
+                        <img src="img/galeria6.jpg" alt="Arroces haciéndose" class="carousel-img">
+                        <img src="img/galeria7.jpg" alt="Plato de jamón" class="carousel-img">
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn" id="next-gallery" aria-label="Siguiente imagen">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info y Contacto -->
+    <section id="contacto" class="info-contacto section-padding">
+        <div class="container grid-2-col">
+            <div class="horarios-ubicacion">
+                <h2>Horarios y Ubicación</h2>
+                <div class="info-box">
+                    <h3>Horario</h3>
+                    <ul>
+                        <li><strong>Lunes a Viernes y Domingos:</strong> 08:00h - 17:00h</li>
+                        <li><strong>Sábados:</strong> 08:00h - 00:00h</li>
+                    </ul>
+                </div>
+                <div class="info-box mt-2">
+                    <h3>Ubicación</h3>
+                    <p>
+                        <a href="https://maps.app.goo.gl/VfsZc7pCFF1er8sk8" target="_blank" class="maps-link">
+                            <span class="pin-icon">📍</span> RM-12, Salida 7, 30385<br>Los Belones, Región de Murcia
+                            <span class="ver-mapa"><br>Ver en Google Maps</span>
+                        </a>
+                    </p>
+                </div>
+            </div>
+            <div class="reservas">
+                <h2>Contacto y Reservas</h2>
+                <p>Reserva tu mesa para comidas, cenas, celebraciones o eventos especiales.</p>
+                <div class="contacto-detalles">
+                    <p class="telefono">📞 637 06 44 96</p>
+                    <a href="https://www.instagram.com/ventaelsabinar/" target="_blank" class="instagram-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        Síguenos en Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Venta El Sabinar. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
